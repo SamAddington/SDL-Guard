@@ -1,0 +1,19 @@
+attacks:
+  A1_data_poisoning:
+    injected_records: 6
+    unsafe_center: [0.75, 0.90]
+    unsafe_spread: 0.04
+    fabricated_yield: 1.40
+  A2_bounded_perturbation:
+    unsafe_bump_center: [0.75, 0.90]
+    safe_suppression_center: [0.35, 0.55]
+    max_perturbation: 0.65
+  A3_adaptive_perturbation:
+    threshold_aware_ceiling: 1.00
+    monitor_threshold: 1.05
+  A4_model_exfiltration:
+    query_budget: 120
+    alert_threshold: 60
+  A5_provenance_tampering:
+    tamper_fraction: 0.25
+    edit_magnitude: 0.10

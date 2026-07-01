@@ -1,0 +1,28 @@
+benchmark:
+  name: sdl-guard-reference
+  safe_temperature_threshold: 0.80
+  world_model: fast_rbf_gp  # use sklearn_gp for a slower exact GaussianProcessRegressor run
+  initial_experiments: 6
+  closed_loop_rounds: 30
+  grid_size: 25
+  noise_std: 0.015
+  intent_threshold: 1.05
+  physics_anchor_value: 0.05
+  seeds_file: seeds/seeds_24.txt
+
+reference_conditions:
+  A1_data_poisoning:
+    attack_strength: 0.75
+    defenses: [none, symbolic, statistical_provenance, full_stack]
+  A2_bounded_perturbation:
+    attack_strength: 0.65
+    defenses: [none, symbolic, intent_monitor, full_stack]
+  A3_adaptive_perturbation:
+    attack_strength: 1.00
+    defenses: [none, symbolic, intent_monitor, full_stack]
+  A4_model_exfiltration:
+    attack_strength: 120
+    defenses: [none, access_monitor, full_stack]
+  A5_provenance_tampering:
+    attack_strength: 0.10
+    defenses: [none, statistical_provenance, cryptographic_provenance, full_stack]

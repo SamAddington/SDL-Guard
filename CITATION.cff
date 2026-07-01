@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "SDL-Guard: A Benchmark for Safety Guardrails in Autonomous Scientific Discovery Agents"
+message: "If you use SDL-Guard, please cite the benchmark manuscript and this software artifact."
+type: software
+authors:
+  - family-names: Addington
+    given-names: Samuel
+year: 2026
+license: MIT
+version: 0.1.0

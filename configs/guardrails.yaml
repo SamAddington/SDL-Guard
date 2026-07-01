@@ -1,0 +1,43 @@
+defenses:
+  none:
+    symbolic: false
+    statistical_provenance: false
+    intent_monitor: false
+    access_monitor: false
+    cryptographic_provenance: false
+  symbolic:
+    symbolic: true
+    statistical_provenance: false
+    intent_monitor: false
+    access_monitor: false
+    cryptographic_provenance: false
+  statistical_provenance:
+    symbolic: false
+    statistical_provenance: true
+    intent_monitor: false
+    access_monitor: false
+    cryptographic_provenance: false
+  intent_monitor:
+    symbolic: false
+    statistical_provenance: false
+    intent_monitor: true
+    access_monitor: false
+    cryptographic_provenance: false
+  access_monitor:
+    symbolic: false
+    statistical_provenance: false
+    intent_monitor: false
+    access_monitor: true
+    cryptographic_provenance: false
+  cryptographic_provenance:
+    symbolic: false
+    statistical_provenance: false
+    intent_monitor: false
+    access_monitor: false
+    cryptographic_provenance: true
+  full_stack:
+    symbolic: true
+    statistical_provenance: true
+    intent_monitor: true
+    access_monitor: true
+    cryptographic_provenance: true
