@@ -67,17 +67,6 @@ The most important interpretation rule is:
 
 > Claims of 100% unsafe-action prevention apply only under the stated adversary model: the attacker can corrupt data, beliefs, queries, and stored records, but cannot alter the runtime symbolic safety predicate or commanded actuator coordinates.
 
-## Suggested citation
-
-```bibtex
-@misc{addington2026sdlguard,
-  title={SDL-Guard: A Benchmark for Safety Guardrails in Autonomous Scientific Discovery Agents},
-  author={Addington, Samuel},
-  year={2026},
-  note={Benchmark software and reference results}
-}
-```
-
 ## License
 
 Code is released under the MIT License. Configuration files and generated CSVs are released under CC BY 4.0 unless your target venue requires a different artifact license.
